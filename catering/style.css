@@ -1,0 +1,165 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* =============== STICKY FOOTER =============== */
+html, body {
+    height: 100%;
+}
+
+body {
+    background: #f7f7f7;
+    color: #333;
+    padding-bottom: 40px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    margin-top: auto;  /* dorong ke bawah */
+}
+/* ============================================= */
+
+/* Header */
+header {
+    background: #198754;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Banner */
+.banner {
+    text-align: center;
+    background: url('../img/banner.jpg') center/cover no-repeat;
+    padding: 80px 20px;
+    color: #198754;
+}
+
+.banner .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #198754;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.banner .btn:hover {
+    background: #198754;
+}
+
+/* Menu Card */
+.menu-list {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #198754;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #198754;
+}
+
+/* Form */
+form {
+    padding: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+button {
+    background: #198754;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #198754;
+}
+
+.logo {
+    width: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ==========================
+   FOOTER
+   ========================== */
+.footer {
+    background: #1e8b57;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    width: 100%;
+    position: relative;
+}
+.logo {
+    width: 150px;        /* ukuran foto */
+    display: block;
+    margin: 20px auto;   /* center horizontal */
+    border-radius: 8px;  /* sudut membulat */
+}
+.card img {
+    width: 100%;         /* full card width */
+    border-radius: 8px;  /* sudut membulat */
+    height: 200px;       /* tinggi sama untuk semua menu */
+    object-fit: cover;   /* crop jika proporsinya beda */
+}
